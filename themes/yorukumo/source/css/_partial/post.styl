@@ -50,6 +50,12 @@
         flex 1
         min-width 0
 
+    // Waline 自带 .wl-panel margin .5em，左右各缩进 8px，表单框比正文窄一圈
+    // 去掉水平 margin，让表单边框和正文列对齐
+    .wl-panel
+      margin-left 0
+      margin-right 0
+
   .post-header
     margin-bottom 2rem
     text-align center
