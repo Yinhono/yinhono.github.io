@@ -14,7 +14,7 @@ timezone: Asia/Shanghai
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
 # 注意：Hexo 要求 url 必须是个合法 URL，留空会构建失败；这里先放占位，部署时再改成真实地址
-url: https://hexo-blog-sandy-seven.vercel.app
+url: https://blog.nekoyin.com
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -103,3 +103,6 @@ theme: yorukumo
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
+
+sitemap:
+  path: sitemap.xml
